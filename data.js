@@ -3,10 +3,15 @@
  * INITIAL_DATA 与 localStorage 深度合并
  */
 
-const DATA_VERSION = 'v21';
+const DATA_VERSION = 'v22';
 
 const INITIAL_DATA = {
   scintilla: [
+    {
+      id: "sci_20261107_01",
+      date: "2026.11.07",
+      content: "好冷。"
+    },
     {
       id: "sci_20261028_01",
       date: "2026.10.28",
