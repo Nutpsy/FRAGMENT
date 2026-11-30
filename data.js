@@ -3,7 +3,7 @@
  * INITIAL_DATA 与 localStorage 深度合并
  */
 
-const DATA_VERSION = 'v22';
+const DATA_VERSION = 'v23';
 
 const INITIAL_DATA = {
   scintilla: [
@@ -76,6 +76,11 @@ const INITIAL_DATA = {
   ],
 
   bSide: [
+    {
+      id: "bs_20261130_01",
+      date: "2026.11.30",
+      content: "潜入泳池，琐事像气泡一样令我窒息"
+    },
     {
       id: "bs_20261028_01",
       date: "2026.10.28",
